@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0B0E">
+  <title>FluxVisuals — Pure visuals. Zero cost.</title>
+  <link rel="icon" href="icon.png">
+  <link rel="preload" as="image" href="icon.png">
+  <link rel="preload" as="image" href="bg.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Этап 1: Preloader. Фон (.pre-bg) и летящее яблоко (#prelogo) — раздельные слои,
+       чтобы яблоко не растворялось вместе с фоном при старте перелёта. -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-bg"></div>
+    <div class="pre-glow"></div>
+    <img id="prelogo" src="icon.png" alt="">
+  </div>
+
+  <!-- Фон -->
+  <div class="bg" aria-hidden="true"></div>
+
+  <!-- Шапка -->
+  <header class="bar">
+    <a class="brand" href="#top">
+      <img class="nav-apple" src="icon.png" alt="FluxVisuals">
+      <span class="brand-name">FluxVisuals</span>
+    </a>
+    <nav class="nav">
+      <a href="#features" data-ru="Фичи" data-en="Features">Фичи</a>
+      <a href="#faq" data-ru="ЧАВО" data-en="FAQ">ЧАВО</a>
+    </nav>
+    <div class="bar-right">
+      <div class="lang" id="lang">
+        <button class="lang-btn act" data-lang="ru" title="Русский" aria-label="Русский">
+          <svg width="18" height="12" viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="2" y="0" fill="#fff"/><rect width="9" height="2" y="2" fill="#0039A6"/><rect width="9" height="2" y="4" fill="#D52B1E"/></svg>
+          RU
+        </button>
+        <button class="lang-btn" data-lang="en" title="English" aria-label="English">
+          <svg width="18" height="12" viewBox="0 0 19 10" aria-hidden="true"><rect width="19" height="10" fill="#B22234"/><rect y="1.11" width="19" height="1.11" fill="#fff"/><rect y="3.33" width="19" height="1.11" fill="#fff"/><rect y="5.55" width="19" height="1.11" fill="#fff"/><rect y="7.78" width="19" height="1.11" fill="#fff"/><rect width="8" height="5.55" fill="#3C3B6E"/></svg>
+          EN
+        </button>
+      </div>
+      <a class="btn-tg" href="https://t.me/projectfluxru" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="pill reveal" data-ru="ПРИВЕТ · ТЫ НА САЙТЕ FLUXVISUALS" data-en="HEY · WELCOME TO FLUXVISUALS">ПРИВЕТ · ТЫ НА САЙТЕ FLUXVISUALS</div>
+    <img id="happle" class="hero-apple" src="icon.png" alt="FluxVisuals">
+    <h1 class="reveal"><span data-ru="Чистые визуалы." data-en="Pure visuals.">Чистые визуалы.</span><br><span class="grad" data-ru="Ноль затрат." data-en="Zero cost.">Ноль затрат.</span></h1>
+    <p class="sub reveal" data-ru="Мы — FluxVisuals, и мы делаем визуал-мод для Minecraft 1.21.11 (Fabric): свои темы, аккуратный HUD и косметику. Сколько это стоит? Ровно 0₽ — без ключей, аккаунтов и оплат." data-en="We're FluxVisuals, and we make a visuals mod for Minecraft 1.21.11 (Fabric): custom themes, a clean HUD and cosmetics. How much does it cost? Exactly 0 — no keys, no accounts, no payments.">Мы — FluxVisuals, и мы делаем визуал-мод для Minecraft 1.21.11 (Fabric): свои темы, аккуратный HUD и косметику. Сколько это стоит? Ровно 0₽ — без ключей, аккаунтов и оплат.</p>
+    <div class="cta reveal">
+      <a class="btn-primary" href="mods/flux-1.0.0.jar" download="flux-1.0.0.jar" id="dlbtn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg>
+        <span data-ru="Скачать .jar" data-en="Download .jar">Скачать .jar</span>
+      </a>
+      <a class="btn-ghost" href="https://t.me/projectfluxru" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.2-1-.7-1.6-1.6-1.3L2.7 10.1c-1 .4-1 1.5-.2 1.8l4.6 1.4 1.8 5.5c.3.8 1.2 1 1.8.4l2.6-2.4 4.7 3.5c.7.5 1.6.1 1.8-.8l2.1-14.9zM8.4 12.9l9.7-6.1c.3-.2.6.2.4.4l-8 7.3-.3 3.2-1.8-4.8z"/></svg>
+        <span data-ru="Telegram-канал" data-en="Telegram channel">Telegram-канал</span>
+      </a>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><span class="stat-v">0&#8381;</span><span class="stat-l" data-ru="навсегда" data-en="forever">навсегда</span></div>
+      <div class="stat"><span class="stat-v">1.21.11</span><span class="stat-l">Fabric</span></div>
+      <div class="stat"><span class="stat-v">100%</span><span class="stat-l" data-ru="бесплатно" data-en="free">бесплатно</span></div>
+    </div>
+  </section>
+
+  <!-- Что внутри -->
+  <section class="sec" id="features">
+    <h2 class="sec-title reveal" data-ru="Что внутри" data-en="What's inside">Что внутри</h2>
+    <div class="cards">
+      <article class="card wide reveal">
+        <span class="num">01</span>
+        <div class="shot"><span data-ru="скрин скоро" data-en="screenshot soon">скрин скоро</span></div>
+        <h3>ThemeManager</h3>
+        <p data-ru="Пресеты (Sync, Amethyst, Cyber, Sunset) и своя палитра с живым выбором цвета. Весь интерфейс перекрашивается мгновенно." data-en="Presets (Sync, Amethyst, Cyber, Sunset) plus your own palette with live color picking. The whole UI recolors instantly.">Пресеты (Sync, Amethyst, Cyber, Sunset) и своя палитра с живым выбором цвета. Весь интерфейс перекрашивается мгновенно.</p>
+      </article>
+      <article class="card tall reveal">
+        <span class="num">02</span>
+        <div class="shot"><span data-ru="скрин скоро" data-en="screenshot soon">скрин скоро</span></div>
+        <h3>TargetHUD</h3>
+        <p data-ru="Плавная карточка цели с анимированной полоской HP, бронёй и дистанцией. Ноль просадок FPS." data-en="A smooth target card with an animated HP bar, armor and distance. Zero FPS drops.">Плавная карточка цели с анимированной полоской HP, бронёй и дистанцией. Ноль просадок FPS.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">03</span>
+        <div class="shot"><span data-ru="скрин скоро" data-en="screenshot soon">скрин скоро</span></div>
+        <h3 data-ru="HUD-модули" data-en="HUD modules">HUD-модули</h3>
+        <p data-ru="Watermark, Keystrokes, ArmorHUD, CPS и другие — перетаскивай куда хочешь, магнитный снап." data-en="Watermark, Keystrokes, ArmorHUD, CPS and more — drag them anywhere, with magnetic snap.">Watermark, Keystrokes, ArmorHUD, CPS и другие — перетаскивай куда хочешь, магнитный снап.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">04</span>
+        <div class="shot"><span data-ru="скрин скоро" data-en="screenshot soon">скрин скоро</span></div>
+        <h3 data-ru="Косметика" data-en="Cosmetics">Косметика</h3>
+        <p data-ru="Шлейфы, круги прыжка, частицы удара, China Hat, Halo — всё красится в твой цвет темы." data-en="Trails, jump circles, hit particles, China Hat, Halo — everything tints to your theme color.">Шлейфы, круги прыжка, частицы удара, China Hat, Halo — всё красится в твой цвет темы.</p>
+      </article>
+      <article class="card wide reveal">
+        <span class="num">05</span>
+        <div class="shot"><span data-ru="скрин скоро" data-en="screenshot soon">скрин скоро</span></div>
+        <h3>ClickGUI</h3>
+        <p data-ru="Чистое своё меню: табы, слайдеры, сохранение конфигов, RU/EN. Конфиги сохраняются сами." data-en="A clean own menu: tabs, sliders, config saving, RU/EN. Configs save automatically.">Чистое своё меню: табы, слайдеры, сохранение конфигов, RU/EN. Конфиги сохраняются сами.</p>
+      </article>
+      <article class="cta-card reveal">
+        <h3 data-ru="Хочешь увидеть выживач?" data-en="Want to see survival gameplay?">Хочешь увидеть выживач?</h3>
+        <p data-ru="Скачивай сейчас — скрины из игры уже на подходе." data-en="Download now — in-game screenshots are on the way.">Скачивай сейчас — скрины из игры уже на подходе.</p>
+        <a class="btn-primary sm" href="mods/flux-1.0.0.jar" download="flux-1.0.0.jar" data-ru="Забрать" data-en="Grab it">Забрать</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ЧАВО: кастомный аккордеон для плавной анимации высоты -->
+  <section class="sec" id="faq">
+    <h2 class="sec-title reveal" data-ru="ЧАВО" data-en="FAQ">ЧАВО</h2>
+    <div class="faq-list">
+      <div class="faq reveal">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span data-ru="FluxVisuals правда бесплатный?" data-en="Is FluxVisuals really free?">FluxVisuals правда бесплатный?</span>
+          <i aria-hidden="true">+</i>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-i"><p data-ru="Да. 100%. Ни ключей, ни аккаунтов, ни оплат." data-en="Yes. 100%. No keys, no accounts, no payments.">Да. 100%. Ни ключей, ни аккаунтов, ни оплат.</p></div>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span data-ru="Какая версия поддерживается?" data-en="Which version is supported?">Какая версия поддерживается?</span>
+          <i aria-hidden="true">+</i>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-i"><p data-ru="Minecraft 1.21.11 с Fabric Loader и Fabric API." data-en="Minecraft 1.21.11 with Fabric Loader and Fabric API.">Minecraft 1.21.11 с Fabric Loader и Fabric API.</p></div>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span data-ru="Забанят ли на серверах?" data-en="Will I get banned on servers?">Забанят ли на серверах?</span>
+          <i aria-hidden="true">+</i>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-i"><p data-ru="Это чисто визуальный мод: он не даёт боевых преимуществ. Но правила частных серверов могут быть своими — уточняй у админов." data-en="It's a purely visual mod: it gives no combat advantages. But private servers set their own rules — check with their admins.">Это чисто визуальный мод: он не даёт боевых преимуществ. Но правила частных серверов могут быть своими — уточняй у админов.</p></div>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span data-ru="Влияет ли на FPS?" data-en="Does it affect FPS?">Влияет ли на FPS?</span>
+          <i aria-hidden="true">+</i>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-i"><p data-ru="Мод написан на Fabric и оптимизирован: просадки минимальные даже на слабых ПК." data-en="The mod is built on Fabric and optimized: impact is minimal even on low-end PCs.">Мод написан на Fabric и оптимизирован: просадки минимальные даже на слабых ПК.</p></div>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span data-ru="Где хранятся конфиги?" data-en="Where are configs stored?">Где хранятся конфиги?</span>
+          <i aria-hidden="true">+</i>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-i"><p data-ru="В папке config/fluxvisuals внутри твоего экземпляра Minecraft. Сохраняются автоматически." data-en="In the config/fluxvisuals folder inside your Minecraft instance. They save automatically.">В папке config/fluxvisuals внутри твоего экземпляра Minecraft. Сохраняются автоматически.</p></div>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span data-ru="Где задать вопрос?" data-en="Where can I ask a question?">Где задать вопрос?</span>
+          <i aria-hidden="true">+</i>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-i"><p data-ru="Заходи в наш Telegram-канал — отвечаем быстро." data-en="Join our Telegram channel — we answer fast.">Заходи в наш Telegram-канал — отвечаем быстро.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Финальный CTA -->
+  <section class="sec">
+    <div class="final reveal">
+      <h2 data-ru="Готов попробовать?" data-en="Ready to try it?">Готов попробовать?</h2>
+      <p data-ru="Один клик. Ноль затрат." data-en="One click. Zero cost.">Один клик. Ноль затрат.</p>
+      <a class="btn-primary" href="mods/flux-1.0.0.jar" download="flux-1.0.0.jar" data-ru="Скачать FluxVisuals" data-en="Download FluxVisuals">Скачать FluxVisuals</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-brand">
+      <img class="nav-apple" src="icon.png" alt="">
+      <span class="brand-name">FluxVisuals</span>
+      <span class="foot-note" data-ru="Бесплатный визуал-мод для Minecraft. Не связан с Mojang." data-en="A free visuals mod for Minecraft. Not affiliated with Mojang.">Бесплатный визуал-мод для Minecraft. Не связан с Mojang.</span>
+    </div>
+    <a class="foot-link" href="https://t.me/projectfluxru" target="_blank" rel="noopener">t.me/projectfluxru</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
